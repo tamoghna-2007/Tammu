@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form>
+         <hr>
+         <fieldset>
+    Name:    <input type="text" name="student name"/><br><br>
+    Password:<input type="password" name="password"/><br><br>
+    Email:<input type="email" name="email"/><br><br>
+    Age:<input type="number" name="age" min="18" max="45"/><br><br>
+Gender:
+<input type="radio" name="gender" value="male">M
+       <input type="radio" name="gender" value="female">F<br><br>
+Intrests:
+<input type="checkbox" name="Intrests" value="Hiking">Hiking<br>
+<input type="checkbox" name="Intrests" value="Reading" >Reading<br>
+<input type="checkbox" name="Intrests" value="Dancing" >Dancing<br>
+<input type="checkbox" name="Intrests" value="Singing" >Singing<br>
+<input type="checkbox" name="Intrests" value="Cooking" >Cooking<br>
+Branch:
+<select name="Branch">
+    <option value="cse">CSE</option>
+     <option value="ece">ECE</option>
+      <option value="csit">CSIT</option>
+       <option value="mech">MECH</option>
+        <option value="bt">BT</option>
+         <option value="ce">CE</option>
+          <option value="pharm">PHARM</option>
+           <option value="bba">BBA</option>
+</select>
+</fieldset>
+<br><br>
+<fieldset>
+
+Year:
+<select name="year">
+    <option value="1st">1st</option>
+     <option value="2nd">2nd</option>
+      <option value="3rd">3rd</option>
+       <option value="4th">4th</option>
+        <option value="5th">5th</option>
+    
+</select>
+<br><br>
+Date of Birth:<input type="date" name="dob"><br><br>
+Prefered time:<input type="time" name="time"><br><br>
+Address:<br>
+<textarea name="Address" rows="4" cols="40"></textarea><br><br>
+Upload resume:
+<input type="file" name="resume"><br><br>
+Favourite colour :<input type="color" name="color"><br><br>
+Satisfaction level(0-10):<input type="range" name="Satisfaction" min="1" max="10"><br><br>
+</fieldset>
+<input type="submit" value="submit">
+<input type="reset" value="reset">
+<button type="button" onclick="alert('This is a button')">click me</button>
+    </form>
+   <hr>
+</body>
+</html>

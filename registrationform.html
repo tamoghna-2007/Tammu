@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Form Validation</title>
+</head>
+<body>
+
+  <h2>Registration Form</h2>
+  
+  <form onsubmit="return validateForm()">
+    Name: <input type="text" id="name"><br><br>
+    Email: <input type="text" id="email"><br><br>
+    Password: <input type="password" id="password"><br><br>
+    <input type="submit" value="Register">
+  </form>
+
+  <p id="error" style="color:red;"></p>
+
+  <script>
+    function validateForm() {
+      var name = document.getElementById("name").value;
+      var email = document.getElementById("email").value;
+      var password = document.getElementById("password").value;
+      var error = document.getElementById("error");
+
+      if (name === "" || email === "" || password === "") {
+        error.textContent = "All fields are required.";
+        return false;
+      }
+
+      if (!validateEmail(email)) {
+        error.textContent = "Please enter a valid email address.";
+        return false;
+      }
+
+      if (password.length < 6) {
+        error.textContent = "Password must be at least 6 characters long.";
+        return false;
+      }
+
+      error.textContent = "";
+      return true;
+    }
+
+    function validateEmail(email) {
+      var re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      return re.test(String(email).toLowerCase());
+    }
+</body>
+</html>

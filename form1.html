@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Registration Form</title>
+</head>
+<body bgcolor="lightgreen">
+   
+  <header>
+    <h1>Student Registration Form</h1>
+  </header>
+
+  <main>
+    <form action="#" method="post">
+      <fieldset>
+        <legend><h2>Personal Details</h2></legend>
+
+        <p>Full Name:</p>
+        <input type="text" name="fullname" required><br><br>
+
+        <p>Roll Number:</p>
+        <input type="text" name="roll" required><br><br>
+
+        <p>Email ID:</p>
+        <input type="email" name="email" required><br><br>
+
+        <p>Gender:</p>
+        <input type="radio" name="gender" value="Male"> <span>Male</span>
+        <input type="radio" name="gender" value="Female"> <span>Female</span>
+        <input type="radio" name="gender" value="Other"> <span>Other</span><br><br>
+      </fieldset>
+
+      <fieldset>
+        <legend><h2>Academic Details</h2></legend>
+
+        <p>Branch:</p>
+        <select name="branch" required>
+          <option value="">--Select--</option>
+          <option value="CSE">Computer Science</option>
+          <option value="ECE">Electronics & Communication</option>
+          <option value="ME">Mechanical</option>
+          <option value="CE">Civil</option>
+          <option value="EE">Electrical</option>
+        </select><br><br>
+
+        <p>Year of Study:</p>
+        <select name="year" required>
+          <option value="">--Select--</option>
+          <option value="1">1st Year</option>
+          <option value="2">2nd Year</option>
+          <option value="3">3rd Year</option>
+          <option value="4">4th Year</option>
+        </select><br><br>
+      </fieldset>
+
+      <fieldset>
+        <legend><h2>Additional Information</h2></legend>
+
+        <p>Hobbies:</p>
+        <input type="checkbox" name="hobbies" value="Sports"> <span>Sports</span>
+        <input type="checkbox" name="hobbies" value="Reading"> <span>Reading</span>
+        <input type="checkbox" name="hobbies" value="Music"> <span>Music</span>
+        <input type="checkbox" name="hobbies" value="Travel"> <span>Travel</span><br><br>
+
+        <p>Address:</p>
+        <textarea name="address" rows="4" cols="50" placeholder="Enter your address here..."></textarea><br><br>
+
+        <p>Phone Number:</p>
+        <input type="tel" name="phone" pattern="[0-9]{10}" required placeholder="e.g., 9876543210"><br><br>
+      </fieldset>
+
+      <footer>
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+      </footer>
+    </form>
+  </main>
+</body>
+</html>

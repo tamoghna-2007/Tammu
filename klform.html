@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Form</title>
+</head>
+<body bgcolor="purple"></body>
+<center>
+    <h1>KL SAMYAK REGISTRATION FORM</h1>
+</center>
+<center>
+      <form action="/submit" method="POST">
+        <label for="name">Name:</label><br>
+        <input type="text" id="name" name="name" required><br><br>
+
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" required><br><br>
+
+    <label for = "contact">Contact Number:</label><br>
+    <input type="tel" id="contact" name="contact" pattern="[0-9]{10}" maxlength="10" required><br><br>
+    
+<label for="year">Year:</label><br>
+        <select id="year" name="year" required>
+            <option value="">--Select Year--</option>
+            <option value="1st">1st Year</option>
+            <option value="2nd">2nd Year</option>
+            <option value="3rd">3rd Year</option>
+            <option value="4th">4th Year</option>
+            <option value="5th">5th Year</option>
+        </select><br><br>
+        <labelfor for="branch">Branch:</label><br>
+        <select id="branch" name="branch" required>
+            <option value="">--Select Branch--</option>
+            <option value="CSE">CSE</option>
+            <option value="ECE">ECE</option>
+            <option value="EEE">EEE</option>
+            <option value="ME">ME</option>
+            <option value="CE">CE</option>
+            <option value="IT">IT</option>
+            <option value="AE">AE</option>
+            <option value="ME">ME</option>
+        </select><br><br>
+
+        <label for="event">Event:</label><br>
+        <select id="event" name="event" required>
+            <option value="">--Select an Event--</option>
+            <option value="Hackathon">Hackathon</option>
+            <option value="Coding Competition">Coding Competition</option>
+            <option value="Tech Talk">Tech Talk</option>
+            <option value="Workshop">Workshop</option>
+            <option value="Seminar">Seminar</option>
+            <option value="Robotics Challenge">Robotics Challenge</option>
+            <option value="App Development">App Development</option>
+            <option value="Web Development">Web Development</option>
+            <option value="Tech Quiz">Tech Quiz</option>
+        </select><br><br>       
+        <label for="date">Event Date:</label><br>
+        <select id="date" name="date" required>
+            <option value="">--Select Event Date--</option>
+            <option value="2024-09-14">14th Sep 2024</option>
+            <option value="2024-09-15">15th Sep 2024</option>
+            <option value="2024-09-16">16th Sep 2024</option>
+        </select><br><br>
+        <input type="date" id="date" name="date" required><br><br>
+        <label for="time">Time Slot:</label><br>
+        <select id="time" name="time" required>
+            <option value="">--Select a Time Slot--</option>
+            <option value="9am-10am">9:00 AM - 10:00 AM</option>
+            <option value="10am-11am">10:00 AM - 11:00 AM</option>
+            <option value="11am-12pm">11:00 AM - 12:00 PM</option>
+            <option value="12pm-1pm">12:00 PM - 1:00 PM</option>
+            <option value="1pm-2pm">1:00 PM - 2:00 PM</option>
+            <option value="2pm-3pm">2:00 PM - 3:00 PM</option>
+            </select><br><br>
+
+
+        <label for="game">Select a Game:</label><br>
+        <select id="game" name="game" required>
+            <option value="">--Choose a Game--</option>
+            <option value="Tug of War">Tug of War</option>
+            <option value="Musical Chairs">Musical Chairs</option>
+            <option value="Balloon Burst">Balloon Burst</option>
+            <option value="Quiz">Quiz</option>
+            <option value="Treasure Hunt">Treasure Hunt</option>
+        </select><br><br>
+        <label for="game-time">Game Time Slot:</label><br>
+        <select id="game-time" name="game-time" required>
+            <option value="">--Select a Game Time Slot--</option>
+            <option value="3pm-4pm">3:00 PM - 4:00 PM</option>
+            <option value="4pm-5pm">4:00 PM - 5:00 PM</option>
+            <option value="5pm-6pm">5:00 PM - 6:00 PM</option>
+        </select><br><br>
+
+
+        <input type="submit" value="Submit">
+</center>
+        </form>
+        <footer>
+            <p>&copy; 2024 KL University. All rights reserved.</p>
+        </footer>
